@@ -42,7 +42,7 @@ Ensure you have the following installed:
 
 ### Clone the Repository
 ```sh
-git clone https://github.com/ClickWithMuleta/EHS.git
+git clone https://github.com/ClickWithMuleta/e-hospital-for-harar-city.git
 ```
 ```sh
 cd eHospital-System
