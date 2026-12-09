@@ -194,37 +194,12 @@ http://127.0.0.1:8000/
   <img src="assets/departements.png" />
 </div>
 
-## 👥 Development Team
-
-Developed as a Bachelor of Science in Computer Science final-year capstone project by a team of four at **Haramaya University**.
-
-**My Contribution — Muleta Sisay**
-
-- Participated in system design and development.
-- Contributed to application implementation and backend development.
-- Worked on integrating intelligent doctor recommendation functionality.
-- Contributed to the overall development and implementation of the system.
-
 ## 🔮 Future Improvements
 
 - Enhanced healthcare analytics and reporting.
 - Improved patient-doctor communication.
 - Advanced recommendation capabilities.
 - Additional integrations with digital healthcare services.
-
-## 📌 Project Information
-
-| Attribute      | Details                         |
-| -------------- | ------------------------------- |
-| Project        | eHospital System for Harar City |
-| Type           | Academic Capstone Project       |
-| Institution    | Haramaya University             |
-| Team Size      | 4 Members                       |
-| Backend        | Django                          |
-| Database       | SQLite                          |
-| Project Status | Academic Project                |
-
-## 👨‍💻 Author
 
 **Muleta Sisay**
 
