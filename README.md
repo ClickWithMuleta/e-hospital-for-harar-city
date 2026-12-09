@@ -188,7 +188,7 @@ http://127.0.0.1:8000/
   <img src="assets/ehospitalforharardasboard.png" />
 </div>
 
-**Departement**
+**Departements**
 
 <div align="center">
   <img src="assets/departements.png" />
